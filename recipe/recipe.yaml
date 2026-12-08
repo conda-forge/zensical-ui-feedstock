@@ -1,5 +1,5 @@
 context:
-  version: "0.0.44"
+  version: "0.0.45"
 
 package:
   name: zensical-ui
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/z/zensical-ui/zensical_ui-${{ version }}.tar.gz
-  sha256: 7c47d4f02b5ac6aedbd0ea0b9591012e13519448df75d5e009af2ea0e60567f2
+  sha256: d894cc122af985b27631336d7220a54fe2ecfc809fc52125d467d6b0dee46503
 
 build:
   number: 0
